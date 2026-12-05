@@ -1,0 +1,10 @@
+{
+  "required_categories": ["EGG"],
+  "bonus_categories": ["VEGETABLE", "DAIRY", "MEAT"],
+  "min_ingredients": 1,
+  "max_ingredients": 4,
+  "base_texture": "smartchef:item/dish_base_plate",
+  "base_nutrition": 6,
+  "base_saturation": 0.7,
+  "dish_type_names": ["Frittata", "Omelette"]
+}

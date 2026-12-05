@@ -1,0 +1,10 @@
+{
+  "required_categories": ["MEAT"],
+  "bonus_categories": ["VEGETABLE", "SPICE"],
+  "min_ingredients": 1,
+  "max_ingredients": 4,
+  "base_texture": "smartchef:item/dish_base_plate",
+  "base_nutrition": 7,
+  "base_saturation": 0.8,
+  "dish_type_names": ["Arrosto", "Grigliata", "Brasato"]
+}

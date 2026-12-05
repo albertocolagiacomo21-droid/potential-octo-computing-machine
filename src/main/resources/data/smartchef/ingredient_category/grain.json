@@ -1,0 +1,8 @@
+{
+  "category": "GRAIN",
+  "items": [
+    "minecraft:wheat", "minecraft:bread",
+    "farmersdelight:rice", "farmersdelight:rice_panicle", "farmersdelight:wheat_dough",
+    "farmersdelight:pasta_dough"
+  ]
+}

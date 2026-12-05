@@ -1,0 +1,10 @@
+{
+  "required_categories": ["FRUIT"],
+  "bonus_categories": ["DAIRY", "SPICE", "GRAIN"],
+  "min_ingredients": 1,
+  "max_ingredients": 4,
+  "base_texture": "smartchef:item/dish_base_plate",
+  "base_nutrition": 4,
+  "base_saturation": 0.4,
+  "dish_type_names": ["Dolce", "Crostata", "Macedonia"]
+}

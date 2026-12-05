@@ -1,0 +1,10 @@
+{
+  "required_categories": ["MEAT", "VEGETABLE"],
+  "bonus_categories": ["LIQUID", "SPICE"],
+  "min_ingredients": 2,
+  "max_ingredients": 6,
+  "base_texture": "smartchef:item/dish_base_bowl",
+  "base_nutrition": 8,
+  "base_saturation": 0.9,
+  "dish_type_names": ["Stufato", "Spezzatino", "Umido"]
+}

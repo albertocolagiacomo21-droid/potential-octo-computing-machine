@@ -1,0 +1,6 @@
+{
+  "category": "DAIRY",
+  "items": [
+    "minecraft:milk_bucket", "farmersdelight:cheese", "minecraft:egg"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "category": "MEAT",
+  "items": [
+    "minecraft:beef", "minecraft:cooked_beef",
+    "minecraft:porkchop", "minecraft:cooked_porkchop",
+    "minecraft:chicken", "minecraft:cooked_chicken",
+    "minecraft:mutton", "minecraft:cooked_mutton",
+    "minecraft:rabbit", "minecraft:cooked_rabbit",
+    "farmersdelight:raw_chicken_cuts", "farmersdelight:cooked_chicken_cuts",
+    "farmersdelight:raw_pork_cuts", "farmersdelight:cooked_pork_cuts",
+    "farmersdelight:raw_mutton_chops", "farmersdelight:cooked_mutton_chops",
+    "farmersdelight:bacon", "farmersdelight:minced_beef"
+  ]
+}

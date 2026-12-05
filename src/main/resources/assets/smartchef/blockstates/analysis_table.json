@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "smartchef:block/analysis_table" }
+  }
+}

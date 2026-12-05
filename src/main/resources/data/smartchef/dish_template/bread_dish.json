@@ -1,0 +1,10 @@
+{
+  "required_categories": ["GRAIN"],
+  "bonus_categories": ["MEAT", "VEGETABLE", "DAIRY"],
+  "min_ingredients": 1,
+  "max_ingredients": 5,
+  "base_texture": "smartchef:item/dish_base_plate",
+  "base_nutrition": 5,
+  "base_saturation": 0.6,
+  "dish_type_names": ["Panino", "Focaccia Ripiena", "Torta Salata"]
+}
