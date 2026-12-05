@@ -1,5 +1,6 @@
 package com.smartchef.registry;
 
+import net.minecraft.world.item.BlockItem;
 import com.smartchef.SmartChef;
 import com.smartchef.item.DiscoveredDishItem;
 import net.minecraft.world.food.FoodProperties;
@@ -12,7 +13,7 @@ public class ModItems {
 
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(SmartChef.MODID);
 
-    public static final DeferredItem<Item> ANALYSIS_TABLE_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.ANALYSIS_TABLE);
+    public static final DeferredItem<BlockItem> ANALYSIS_TABLE_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.ANALYSIS_TABLE);
 
     public static final DeferredItem<DiscoveredDishItem> DISCOVERED_DISH = ITEMS.register(
             "discovered_dish",
