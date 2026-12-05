@@ -8,6 +8,7 @@ import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
 
 /**
  * Qui avviene la parte "texture generata" visibile al giocatore: il modello
@@ -17,7 +18,7 @@ import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
  * texture ogni volta che l'item viene disegnato: stesso file PNG, colori
  * diversi per ogni piatto scoperto.
  */
-@Mod.EventBusSubscriber(modid = SmartChef.MODID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+@EventBusSubscriber(modid = SmartChef.MODID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 public class ClientSetup {
 
     @SubscribeEvent
