@@ -1,0 +1,75 @@
+plugins {
+    id 'java-library'
+    id 'idea'
+    id 'net.neoforged.moddev' version '2.0.78'
+}
+
+version = '1.0.0'
+group = 'com.smartchef'
+
+base {
+    archivesName = 'smartchef'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    mavenCentral()
+    // Repository Modrinth, usato per scaricare Farmer's Delight come dipendenza di compilazione
+    maven {
+        name = 'Modrinth'
+        url = 'https://api.modrinth.com/maven'
+        content {
+            includeGroup 'maven.modrinth'
+        }
+    }
+}
+
+neoForge {
+    version = project.neo_version
+
+    runs {
+        client {
+            client()
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'smartchef'
+        }
+        server {
+            server()
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'smartchef'
+            programArgument '--nogui'
+        }
+    }
+
+    mods {
+        smartchef {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+dependencies {
+    // Farmer's Delight 1.2.11a per 1.21.1 NeoForge, scaricato da Modrinth.
+    // Se cambi versione controlla lo slug/versione corretta su modrinth.com/mod/farmers-delight
+    compileOnly 'maven.modrinth:farmers-delight:1.21.1-1.2.11a'
+
+    // Per testare in-game con /runClient ti serve il jar anche a runtime:
+    runtimeOnly 'maven.modrinth:farmers-delight:1.21.1-1.2.11a'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('processResources', ProcessResources) {
+    var replaceProperties = [
+            minecraft_version: project.minecraft_version,
+            neo_version_range: project.neo_version_range,
+            loader_version_range: project.loader_version_range,
+            mod_version: project.version,
+    ]
+    inputs.properties replaceProperties
+
+    filesMatching(['META-INF/neoforge.mods.toml']) {
+        expand replaceProperties + [project: project]
+    }
+}
