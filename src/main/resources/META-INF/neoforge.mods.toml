@@ -3,26 +3,26 @@ loaderVersion = "${loader_version_range}"
 license = "MIT"
 
 [[mods]]
-modId = "${mod_id}"
-version = "${mod_version}"
-displayName = "${mod_name}"
+modId = "smartchef"
+version = "1.0.0"
+displayName = "Smart Chef"
 description = '''Osserva gli ingredienti messi nelle stazioni di Farmer's Delight, indovina il piatto piu simile, gli genera un nome e un aspetto, e lo ricorda per le prossime volte.'''
 
-[[dependencies.${mod_id}]]
+[[dependencies.smartchef]]
     modId = "neoforge"
     type = "required"
     versionRange = "${neo_version_range}"
     ordering = "NONE"
     side = "BOTH"
 
-[[dependencies.${mod_id}]]
+[[dependencies.smartchef]]
     modId = "minecraft"
     type = "required"
     versionRange = "[${minecraft_version},1.22)"
     ordering = "NONE"
     side = "BOTH"
 
-[[dependencies.${mod_id}]]
+[[dependencies.smartchef]]
     modId = "farmersdelight"
     type = "required"
     versionRange = "[1.2.0,)"
